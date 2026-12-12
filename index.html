@@ -176,6 +176,29 @@
   </div>
 </section>
 
+
+<section class="section" id="optimisation">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3 section-heading">Multi Objective Optimisation</h2>
+        <div class="content has-text-justified">
+          <p>
+  The multi-objective optimisation framework jointly considers three objectives:
+  <strong>maximising vehicle throughput, improving pedestrian safety, and
+  ensuring crossing accessibility for slower pedestrians.</strong>
+  Using NSGA-II, it explores trade-offs among these objectives to generate
+  a Pareto-optimal set of signal timing plans, supporting Balanced,
+  Traffic-First, Safety-First, and Pedestrian-First operating priorities.
+  XGBoost surrogate models accelerate the optimisation, while a distilled
+  decision-tree policy enables efficient plan selection during operation.
+</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section has-background-light" id="results">
   <div class="container is-max-desktop">
     <div class="has-text-centered mb-5">
