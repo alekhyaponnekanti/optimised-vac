@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="Optimised Vehicle-Actuated Traffic Signal Control: a multi-objective framework for pedestrian accessibility and emergency vehicle preemption.">
+  <meta name="keywords" content="Vehicle-Actuated Control, Traffic Signal Optimisation, Pedestrian Accessibility, Emergency Vehicle Preemption, Metaheuritic Algorithms, Edge AI">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10243a">
+  <title>Optimised VAC | Multi-Objective Traffic Signal Control</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="icon" href="./static/images/favicon.svg">
+
+  <style>
+    :root { --vac-navy:#10243a; --vac-blue:#245b78; --vac-teal:#168b83; --vac-pale:#eef4f6; }
+    html { scroll-behavior:smooth; scroll-padding-top:4.5rem; }
+    body { color:#243342; }
+    .navbar { position:sticky; top:0; z-index:30; background:rgba(255,255,255,.97); box-shadow:0 1px 10px rgba(16,36,58,.07); }
+    .navbar-item, .navbar-link { font-weight:600; }
+    .publication-title { color:var(--vac-navy); line-height:1.15; }
+    .publication-subtitle { max-width:850px; margin:1rem auto 1.5rem; color:#526779; font-size:1.25rem; }
+    .author-block { display:inline-block; margin:.2rem .35rem; }
+    .author-block a { color:var(--vac-blue); }
+    .affiliation-note { color:#647789; font-size:.95rem; margin-top:.7rem; }
+    .button.is-vac { background:var(--vac-navy); border-color:var(--vac-navy); color:white; }
+    .button.is-vac:hover { background:var(--vac-blue); color:white; }
+    .hero-visual { background:linear-gradient(135deg,#10243a,#245b78 60%,#168b83); border-radius:14px; padding:3.2rem 1.5rem; color:white; text-align:center; }
+    .hero-visual .icon { font-size:3rem; margin-bottom:1rem; }
+    .hero-visual p { max-width:650px; margin:auto; color:#eaf4f6; }
+    .section-heading { color:var(--vac-navy); }
+    .soft-panel { background:var(--vac-pale); border-radius:12px; padding:1.35rem; height:100%; }
+    .placeholder-figure { min-height:190px; border:2px dashed #b6c8d0; border-radius:10px; background:#f6f9fa; display:flex; align-items:center; justify-content:center; text-align:center; padding:1.5rem; color:#597181; }
+    .placeholder-figure .icon { display:block; font-size:2rem; margin-bottom:.65rem; color:var(--vac-teal); }
+    .metric-card { border:1px solid #e2eaee; border-radius:12px; padding:1.25rem; height:100%; }
+    .metric-value { color:var(--vac-teal); font-size:2.25rem; font-weight:700; line-height:1.1; }
+    .metric-label { color:#43596a; font-weight:600; margin-top:.5rem; }
+    .metric-context { color:#71818d; font-size:.85rem; margin-top:.4rem; }
+    .pipeline-step { border-left:4px solid var(--vac-teal); background:#f4f8f9; border-radius:6px; padding:1rem 1.1rem; margin-bottom:.8rem; }
+    .pipeline-step strong { color:var(--vac-navy); }
+    .small-note { color:#6c7c87; font-size:.88rem; }
+    .footer { background:#f5f8f9; }
+    pre { white-space:pre-wrap; overflow-wrap:anywhere; }
+    @media(max-width:768px) { .publication-title { font-size:2rem !important; } .publication-subtitle { font-size:1.05rem; } .hero-visual { padding:2.2rem 1rem; } }
+  </style>
+</head>
+
+<body>
+<nav class="navbar" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <a class="navbar-item has-text-weight-bold" href="#top">Optimised VAC</a>
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="vacNavbar">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </a>
+  </div>
+  <div id="vacNavbar" class="navbar-menu">
+    <div class="navbar-end">
+      <a class="navbar-item" href="#overview">Overview</a>
+      <a class="navbar-item" href="#methodology">Methodology</a>
+      <a class="navbar-item" href="#results">Results</a>
+      <a class="navbar-item" href="#publication">Publication</a>
+    </div>
+  </div>
+</nav>
+
+<section class="hero" id="top">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="has-text-centered">
+        <h3 class="title is-1 publication-title">Real-Time Pedestrian and Emergency Aware Optimisation of Vehicle-Actuated Signal Control for Heterogeneous Traffic</h3>
+        <p class="publication-subtitle">A Multi-Objective Framework for Pedestrian Accessibility and Emergency Vehicle Preemptions</p>
+
+        <div class="is-size-5 publication-authors">
+          <span class="author-block">Anonymous Authors</span>
+        </div>
+
+        <div class="publication-links mt-4">
+          <span class="link-block">
+            <a class="external-link button is-normal is-rounded is-vac" href="#publication">
+              <span class="icon"><i class="fas fa-file-alt"></i></span><span>Paper status</span>
+            </a>
+          </span>
+          <span class="link-block">
+            <a class="external-link button is-normal is-rounded is-dark" href="#methodology">
+              <span class="icon"><i class="fas fa-project-diagram"></i></span><span>Methodology</span>
+            </a>
+          </span>
+          <span class="link-block">
+            <a class="external-link button is-normal is-rounded is-dark" href="#results">
+              <span class="icon"><i class="fas fa-chart-line"></i></span><span>Results</span>
+            </a>
+          </span>
+          <span class="link-block">
+  <a class="external-link button is-normal is-rounded is-dark"
+     href="https://github.com/alekhyaponnekanti/optimised-vac-code"
+     target="_blank"
+     rel="noopener noreferrer">
+    <span class="icon"><i class="fab fa-github"></i></span>
+    <span>Code</span>
+  </a>
+</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section pt-2">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">
+      Towards more inclusive and responsive intersections
+    </h2>
+
+    <p class="has-text-centered mb-5">
+      Multi-objective traffic signal optimisation that considers pedestrian
+      accessibility alongside vehicle efficiency, with a priority mechanism
+      for emergency vehicles.
+    </p>
+
+    <video class="project-video" controls playsinline preload="metadata">
+      <source src="./static/videos/traffic-demo.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+</section>
+
+<section class="section" id="overview">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3 section-heading">Overview</h2>
+        <div class="content has-text-justified">
+          <p>Vehicle-actuated control (VAC) adapts green duration to vehicle arrivals but commonly treats pedestrian service and emergency priority as separate functions. This paper presents a pedestrian and emergency aware signal control framework that combines automatic movement compatible phase generation, passenger-car-equivalent (PCE) demand modelling, waiting dependent non-compliance risk, surrogate-assisted NSGA-II optimisation, and compact decision tree policy execution. A cycle consistent formulation represents vehicle phases, concurrent pedestrian phases, and clearance intervals explicitly, with crossing completeness and saturation constraints imposed during the offline search. The resulting Pareto library supports balanced, traffic-first, safety-first, and pedestrian-first priorities. In the matched-demand SUMO comparison using 26,003 vehicles and 3,337 pedestrians, mean pedestrian waiting time falls from 47.8s to 26.1s (45.4\%), mean vehicle delay from 68.4 to 57.2s/veh (16.4\%), and critical lane-group rises from 421veh/h to 474 veh/h (12.6\%). The offline model assigns the selected proposed plan pedestrian-safety and slow-pedestrian-accessibility scores of 0.80 and 0.85. These results demonstrate a computationally compact approach to balancing pedestrian service and vehicle performance, with emergency preemption evaluated separately.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="columns is-variable is-4 mt-4">
+      <div class="column">
+        <div class="soft-panel">
+          <h3 class="title is-5">Research focus</h3>
+          <p>Multi-objective traffic signal optimisation with explicit consideration of pedestrian accessibility and safety.</p>
+        </div>
+      </div>
+      <div class="column">
+        <div class="soft-panel">
+          <h3 class="title is-5">Evaluation</h3>
+          <p>SUMO-based simulation, compared against vehicle-actuated control using pedestrian and vehicle performance measures.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section has-background-light" id="methodology">
+  <div class="container is-max-desktop">
+    <div class="has-text-centered mb-5">
+      <h2 class="title is-3 section-heading">Methodology</h2>
+      <p class="subtitle is-6">A five-stage framework: Stages 1&ndash;4 run offline and Stage 5 runs on the live controller.</p>
+    </div>
+
+    <div class="columns is-vcentered">
+      <div class="column is-7">
+        <div class="pipeline-step"><strong>Stage 1: Intersection modelling and phase generation (offline)</strong><br>The movement-compatibility graph is built from the intersection geometry. Bron Kerbosch enumerates maximal cliques as candidate compatible movement groups, and a scheduling step orders them into a legal cyclic schedule with transition clearances.</div>
+        <div class="pipeline-step"><strong>Stage 2: Behaviour-aware state construction (offline)</strong><br>A 21-feature state vector combines service-group availability, vehicle and pedestrian queues, recent exposure and waiting, and context (weather, obstruction probability, time of day). Pedestrian waiting feeds a non-compliance probability that raises effective exposure in the risk objective.</div>
+        <div class="pipeline-step"><strong>Stage 3: Surrogate-assisted multi-objective optimisation (offline)</strong><br>One XGBoost surrogate per objective estimates the vehicle-flow, pedestrian-safety and accessibility scores, and NSGA-II searches signal plans to return a Pareto set. Selected non-dominated plans are re-evaluated with the exact model.</div>
+        <div class="pipeline-step"><strong>Stage 4: Pareto analysis and policy distillation (offline)</strong><br>Front size, spread and hypervolume describe the trade-off per demand regime. One plan per operating preset is stored in a response-plan library and distilled into a shallow decision tree.</div>
+        <div class="pipeline-step"><strong>Stage 5: Deployment and real-time use (online)</strong><br>At each controller update interval the controller checks for an emergency alert; otherwise it builds the state vector and looks up the plan in the decision tree.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section has-background-light" id="results">
+  <div class="container is-max-desktop">
+    <div class="has-text-centered mb-5">
+      <h2 class="title is-3 section-heading">Experimental Results</h2>
+      <p class="subtitle is-6">Reported changes relative to the vehicle-actuated control baseline.</p>
+    </div>
+
+    <div class="columns is-multiline is-variable is-3">
+      <div class="column is-half">
+        <div class="metric-card">
+          <div class="metric-value">45.4%</div>
+          <div class="metric-label">Reduction in mean pedestrian waiting time</div>
+          <div class="metric-context">Relative to the vehicle-actuated baseline.</div>
+        </div>
+      </div>
+      <div class="column is-half">
+        <div class="metric-card">
+          <div class="metric-value">39.9%</div>
+          <div class="metric-label">Reduction in 95th-percentile pedestrian waiting time</div>
+          <div class="metric-context">Relative to the vehicle-actuated baseline.</div>
+        </div>
+      </div>
+      <div class="column is-half">
+        <div class="metric-card">
+          <div class="metric-value">16.4%</div>
+          <div class="metric-label">Reduction in mean vehicle delay</div>
+          <div class="metric-context">Relative to the vehicle-actuated baseline.</div>
+        </div>
+      </div>
+      <div class="column is-half">
+        <div class="metric-card">
+          <div class="metric-value">12.6%</div>
+          <div class="metric-label">Increase in critical-approach flow</div>
+          <div class="metric-context">Relative to the vehicle-actuated baseline.</div>
+        </div>
+      </div>
+    </div>
+
+    
+<div class="columns is-variable is-4 mt-4">
+  <div class="column">
+    <figure class="image">
+      <img
+        src="./static/images/pareto_school_zone.png"
+        alt="Pareto front showing the trade-offs between traffic efficiency, pedestrian safety and accessibility">
+    </figure>
+    <p class="has-text-centered mt-2">
+      <strong>Pareto-front plot for a school zone</strong>
+    </p>
+  </div>
+
+  <div class="column">
+    <figure class="image">
+      <img
+        src="./static/images/pareto_market_rush.png"
+        alt="Comparison of proposed traffic signal control and baseline vehicle-actuated control">
+    </figure>
+    <p class="has-text-centered mt-2">
+      <strong>Pareto-front plot for a market </strong>
+    </p>
+  </div>
+</div>
+
+  </div>
+</section>
+
+<section class="section" id="publication">
+  <div class="container is-max-desktop">
+    <div class="has-text-centered">
+      <h2 class="title is-3 section-heading">Publication and Resources</h2>
+      <div class="content">
+        <p>The manuscript is not yet publicly available. A public preprint or publication link will be added here when available.</p>
+        <p><strong>Paper:</strong> Not publicly available yet<br>
+      </div>
+    </div>
+    <div class="content mt-5">
+      <h3 class="title is-4">BibTeX</h3>
+      <p class="small-note">Citation details will be added once the manuscript has a public record.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <p><strong>Optimised Vehicle-Actuated Traffic Signal Control</strong></p>
+    </div>
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content has-text-centered small-note">
+          <p>Website adapted from the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template">Academic Project Page Template</a>, based on the Nerfies project page. Template source is licensed under CC BY-SA 4.0. Please retain the applicable attribution and license notices when distributing modified template code.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var burgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+    burgers.forEach(function (burger) {
+      burger.addEventListener('click', function () {
+        var target = document.getElementById(burger.dataset.target);
+        burger.classList.toggle('is-active');
+        if (target) target.classList.toggle('is-active');
+      });
+    });
+  });
+</script>
+</body>
+</html>
